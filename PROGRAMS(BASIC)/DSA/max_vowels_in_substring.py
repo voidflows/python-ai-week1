@@ -10,9 +10,9 @@ for ch in range(k):
 max_count = count
 
 for ch in range(k,len(word)):
-    if word[ch - k] in vowels:
+    if word[ch - k] in vowels: #outgoing character
         count -= 1
-    if word[ch] in vowels:
+    if word[ch] in vowels: #incoming character
         count += 1
 
     if count > max_count:

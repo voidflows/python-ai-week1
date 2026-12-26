@@ -9,7 +9,7 @@ for i in range(k):
 result.append(len(frequency))
 
 for i in range(k,len(elements)):
-    outgoing = elements[i - k]
+    outgoing = elements[i - k] # i - k = outgoing index , elements[i - k] gives out going element
     incoming = elements[i]
 
     frequency[outgoing] -= 1
